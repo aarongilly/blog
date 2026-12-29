@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: aarongilly
+  baseUrl: aarongilly.com
   ignorePatterns:
     - private
     - templates
